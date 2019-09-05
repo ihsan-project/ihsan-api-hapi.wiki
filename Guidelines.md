@@ -1,3 +1,6 @@
+## Code Styling
+Khatm follows the [Hapi Style Guide](https://hapi.dev/resources/styleguide/), which is enforced by the ESLint settings in `./.eslintrc.json`
+
 ## Node scripts
 - Take advantage of all package.json [script capabilities](https://docs.npmjs.com/misc/scripts)
 - Use `pre` and `post` capabilities of package.json scripts to chain dependencies
