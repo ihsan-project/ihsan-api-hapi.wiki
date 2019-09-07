@@ -35,7 +35,7 @@ In the event of a breach of data, the following actions will be taken **immediat
 - Regenerate and update tokens for
   - Database credentials
   - SSO client tokens
-  - CI/CD
+  - Continuous Integration/Deployment service access
   - Platform Developer access to Cloud Services
 - Revoke all user access tokens to force them to reauthenticate
 - Find the security vulnerabilities exploited and make changes to secure the system
