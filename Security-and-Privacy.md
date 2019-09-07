@@ -28,3 +28,16 @@ But, that's not where it ends. They can feed your password into a machine learni
 Losing your digital information to companies like Cambridge Analytica is bad, it's a pain to secure all your services again, and the long term consequences are emotionally challenging. But what would physically damage you and your family immediately can be loss of financial security. 
 
 Keeping up with PCI compliance is no joke, so we just won't touch it. Here our platform providers save the day yet again (and takes a big deserved cut for their services) by providing payment systems through our mobile applications.
+
+## Data breach procedures
+
+In the event of a breach of data, the following actions will be taken **immediately**,
+- Regenerate and update tokens for
+  - Database credentials
+  - SSO client tokens
+  - CI/CD
+  - Platform Developer access to Cloud Services
+- Revoke all user access tokens to force them to reauthenticate
+- Find the security vulnerabilities exploited and make changes to secure the system
+
+An investigation will take place to identify the culprit and report them to the proper authorities.
