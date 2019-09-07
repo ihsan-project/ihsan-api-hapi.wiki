@@ -1,27 +1,27 @@
-We've given this a lot of thought because protecting the privacy of our users is necessary for Khatm to achieve our goals. We ended up landing on a simple scheme for authenticating our users into our system, but with a lot of best practices, and a set of guidelines, to continue to scale into a global organization.
+We've given this a lot of thought because protecting the privacy of our users is necessary for Khatm to achieve our goals. We ended up landing on a simple scheme for authorizing users to use our services, but with a lot of best practices, and a set of guidelines, to help us continue to scale into a global organization.
 
 ## Guidelines
 
-We'll begin with the guidelines to set help set the context needed to understand fully why we made the technical decisions that we have so far.
+We'll begin here to set the context to help you understand why we have made technical decisions that will limit what we are able to do.
 
-The following rules make things more challenging for us, but also protects us and our users from identity theft and other forms of information about.
+The following rules make things more challenging for us, but also protects us and our users from identity theft and other forms of information abuse,
 - Rely on the platform providers.
 - Do not store personally identifiable information such as DOB, gender, or location.
-- Do not touch financial information or transactions through our services.
+- Do not touch financial information or transactions through our platform.
 
 ## Relying on Platform Providers and SSO
 
 Google and Apple, who are not only the application services we use but also the operating systems that our mobile client users are on, are able and willing to provide the best security they can. By relying only on the platform providers for authentication, our authorization system for our Khatm platform services can remain simple. 
 
-At the worst-case scenario, if there is a data breach into our databases, user password information cannot be decoded because we don't collect and store any, and the highest level of information that hackers can get from us will be email address (in the case of Apple, they won't even get that if you choose that option on your device) which will be worthless for them.
+At the worst-case scenario, if there is a data breach into our databases, user password information cannot be decoded because we don't collect any. The highest level of information that hackers can get from us will be an email address (not even that in the case of Apple) which will be worthless for them.
 
-This achieves two security principles, **patternless** and **worthless**. Any service can get your email address and your email providers send most emails you receive into junk for you before you even see it in your inbox. We hope to be absolutely worthless and uninteresting for anyone but someone targetting us for personal reasons. There will be other security measures in place for that.
+This achieves two security principles, **patternless** and **worthless**. Any service can get your email address for a few pennies. Your email providers filter most emails before you even see it in your inbox. We hope to be absolutely worthless and uninteresting for anyone wishing to profit from the people who use our services.
 
 ## Personally Identifiable Information
 
-Retaining personally identifiable information is becoming a larger security risk due to machine learning. Remember the security principle of patternless? If we stored passwords in our servers, even with some form of encryption, it would be a short amount of time (and getting shorter) before hackers reverse engineer our encryptions and then get to your password.
+Retaining personally identifiable information is becoming a larger security risk due to machine learning. Remember the security principle of patternless? If we stored passwords in our servers, even with some form of encryption, it would be a short amount of time (and getting shorter) before hackers reverse engineer our encryptions and see the text of your password.
 
-But then once they have one of your passwords, they can now feed it into a machine learning system to phish attack other services you use with smarter attempts, knowing your DOB and location information (which we have a rule about not retaining).
+But, that's not where it ends. They can feed your password into a machine learning system with other data such as your DOB and location information (which we have a rule about not retaining), and then instigate smart phishing attacks on the other services you use.
 
 ### Financial Information
 
