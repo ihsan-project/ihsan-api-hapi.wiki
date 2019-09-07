@@ -12,8 +12,10 @@ In a Node.js environment, the first point is **critical**. Our number of depende
 
 Within a few days of development, we encountered one of these vulnerability findings. We used `npm outdated` to list and update old libraries, ran `npm test`, and since we had 100% coverage so early into development, we were sure everything was still working. A few minutes of work, and all the vulnerabilities were resolved without any worry of hidden bugs somewhere.
 
-If we strive to update our tests for any new functionality or create a test for any bugs that show up to make sure the bug doesn't arise again, we can maintain security while moving fast and not being in anxiety so much. Please try to,
-- Create TDD examples (individual tests) that can run on its own, and as part of the entire suite. This will help make sure that the functionality is stable both as an independent unit and as part of the entire system, not causing any side effects.
+If you do the following, we can maintain security while moving fast and not being in anxiety so much,
+- Update tests for any new functionality.
+- Create a test for any bugs. This not only helps to reproduce the bug for faster fixing, but also makes sure the bug doesn't arise again.
+- Make each TDD examples (individual tests) that can run on its own, and as part of the entire suite. This will help make sure that the functionality is stable both as an independent unit and as part of the entire system, not causing any side effects.
 
 ## Node scripts
 - Take advantage of all package.json [script capabilities](https://docs.npmjs.com/misc/scripts)
