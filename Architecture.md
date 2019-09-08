@@ -53,7 +53,7 @@ The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster
 
 Most of the early architecture of Khatm API was inspired (and copied!) out of that example, such as:
 - [Schmervices](https://hapipal.com/docs/schmervice) such as `User`
-- [Schwifty](https://hapipal.com/docs/schwifty) which provides a wrapper around (knex)[http://knexjs.org/]. Knex provides helpful production maintenance and scaling activities such as migrations and seeding of data.
+- [Schwifty](https://hapipal.com/docs/schwifty) which provides a wrapper around [knex](http://knexjs.org/). Knex provides helpful production maintenance and scaling activities such as migrations and seeding of data.
 - Error Extension on [Pre-Response Lifecycle](https://hapi.dev/api/?v=18.3.2#request-lifecycle). Extensions and Request LifeCycles exemplifies a powerful aspect of the Hapi.js framework.
 
 # Khatm API
