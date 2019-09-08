@@ -1,23 +1,23 @@
+One of the reasons Khatm exists is to give people the opportunity to experience real-world software development, especially if they're young and need that valuable entry-level experience. 
+
+Khatm helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. 
+
+In some areas, such as cost-effective, scalable, extensible, backend servers... we take re-invention of wheels as a serious offense. Khatm leverages the community for best practices, from top to bottom.
+
 ## Node.js Environment
 Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any bad ones that didn't fit the current and future needs of Khatm.
 
 But there were a few key aspects of the Khatm organization, and our vision, that helped us land on Node.js.
 
-1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors to our platform is to source from where the larger pool of skilled engineers. As of this writing (2019), Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
+1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors to our platform is to source from the larger pool of skilled engineers. As of this writing (2019), Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
 1. Node.js is a mature framework. Chasing popular isn't what we here at Khatm are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has a decade under its belt.
-1. Personal Experience. Truth to be told, we already have Node.js experience and know many other Node.js developers.
+1. Personal Experience. Truth to be told, we already have Node.js experience in enterprise-class software and know many other Node.js developers.
 
 ## Hapi.js
 
-One of the reasons Khatm exists is to give people the opportunity to experience real-world software development, especially if they're young and need that valuable entry-level experience. 
+[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses Hapi to serve mobile applications and [SPA Websites](https://merehead.com/blog/single-page-application-vs-multi-page-application/).
 
-Khatm helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. Hapi.js offers these things and Khatm will continue to leverage the community for best practices. 
-
-In some areas, such as cost-effective, scalable, extensible, backend servers... we take re-invention of wheels as a serious offense.
-
-[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses Hapi to serve mobile applications and SPA websites.
-
-Out of the box, Hapi offers (straight out of the website):
+Out of the box, Hapi offers (straight out of their website):
 - End-to-end Code Hygiene — hapi requires the most secure settings to manage, control, and distribute code, including 2FA for all contributors.
 - Secure Defaults, Updated Regularly — every hapi component comes with the most secure defaults out-of-the-box. Along with protecting server load with payload limits and request timeouts, hapi blocks error messages that could leak information or echo back exploits.
 - Integrated Authorization and Authentication Architecture — the most comprehensive authorization and authentication API available in a Node framework.
@@ -28,7 +28,20 @@ Out of the box, Hapi offers (straight out of the website):
 
 ## The Hapi Pal Design
 
-[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a CLI to create projects, and quickly add boilerplate code for routes and services. Khatm also uses Hpal's documentation as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices).
+[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a CLI to create projects, and quickly add boilerplate code for routes and services. 
+
+Right out of the box (`npx hpal create [project name]`) [you get](https://hapipal.com/docs/boilerplate#--the-pal-boilerplate):
+- Conventions for building plugins by mapping the entire hapi plugin API onto files and folders, using haute-couture.
+- lab test suite and eslint configuration.
+- Powerful, 12factor-oriented deployment configuration using confidence and dotenv.
+- Up-to-date versions of all dependencies.
+- Follows established hapi best practices out of the box.
+- The code is minimal and completely generic– no need to find-and-replace with your project name to get started.
+
+We've also added the following from the Hpal community:
+- Objection ORM flavor.
+
+Khatm also uses [Hpal's documentation](https://hapipal.com/docs) as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices).
 
 ## RealWorld Spec Community
 
