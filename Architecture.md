@@ -4,6 +4,8 @@ Khatm helps by using technology that comes with lots of documentation and conten
 
 In some areas, such as cost-effective, scalable, extensible, backend servers... we take re-invention of wheels as a serious offense. Khatm leverages the community for best practices, from top to bottom.
 
+# The community
+
 ## Node.js Environment
 Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any bad ones that didn't fit the current and future needs of Khatm.
 
@@ -28,10 +30,10 @@ Out of the box, Hapi offers (straight out of their website):
 
 ## The Hapi Pal Design
 
-[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a CLI to create projects, and quickly add boilerplate code for routes and services. 
+[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a [CLI](https://hapipal.com/docs/hpal) to create projects, and quickly add boilerplate code for routes and services. 
 
-Right out of the box (`npx hpal create [project name]`) [you get](https://hapipal.com/docs/boilerplate#--the-pal-boilerplate):
-- Conventions for building plugins by mapping the entire hapi plugin API onto files and folders, using haute-couture.
+Right [out of the box]((https://hapipal.com/docs/boilerplate#--the-pal-boilerplate)) (`npx hpal create [project name]`) you get:
+- Conventions for building plugins by mapping the entire hapi plugin API onto files and folders, using [haute-couture](https://hapipal.com/docs/haute-couture#api-reference).
 - lab test suite and eslint configuration.
 - Powerful, 12factor-oriented deployment configuration using confidence and dotenv.
 - Up-to-date versions of all dependencies.
@@ -39,10 +41,27 @@ Right out of the box (`npx hpal create [project name]`) [you get](https://hapipa
 - The code is minimal and completely generic– no need to find-and-replace with your project name to get started.
 
 We've also added the following from the Hpal community:
-- Objection ORM flavor.
+- [Objection ORM flavor](https://github.com/hapipal/boilerplate#objection-orm). [Github code](https://github.com/hapipal/boilerplate/commit/objection)
 
-Khatm also uses [Hpal's documentation](https://hapipal.com/docs) as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices).
+Khatm also uses [Hpal's documentation](https://hapipal.com/docs) as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices). 
+
+Reading their [getting started](https://hapipal.com/getting-started) document was like slowly walking into a pool a little too early in the summer, testing the temperature each way. Easier entry to the normally choppy waters of a production environment at sea.
 
 ## RealWorld Spec Community
 
-The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [helpful examples](https://github.com/devinivy/hapipal-realworld-example-app).
+The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [helpful examples](https://github.com/devinivy/hapipal-realworld-example-app). 
+
+Most of the early architecture of Khatm API was inspired (and copied!) out of that example, such as:
+- [Schmervices](https://hapipal.com/docs/schmervice) such as `User`
+- [Schwifty](https://hapipal.com/docs/schwifty) which provides a wrapper around (knex)[http://knexjs.org/]. Knex provides helpful production maintenance and scaling activities such as migrations and seeding of data.
+- Error Extension on [Pre-Response Lifecycle](https://hapi.dev/api/?v=18.3.2#request-lifecycle). Extensions and Request LifeCycles exemplifies a powerful aspect of the Hapi.js framework.
+
+# Khatm API
+
+Some of the unique architectural decisions we've made are outlined in this section.
+
+## Settings Schmervice
+
+## Access Key Authorization
+
+## OpenAPI 3.0 Documentation
