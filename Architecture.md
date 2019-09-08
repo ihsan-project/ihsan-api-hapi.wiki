@@ -1,17 +1,35 @@
 ## Node.js Environment
 Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any bad ones that didn't fit the current and future needs of Khatm.
 
-But there were a few key aspects of the Khatm organization, and our vision, that helped us land on Node.js as the framework of our choice.
+But there were a few key aspects of the Khatm organization, and our vision, that helped us land on Node.js.
 
-1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors to our platform is where there are the most skilled engineers. As of this writing (2019), Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
-1. Node.js is a mature framework. Chasing popular isn't what we here at Khatm are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has 10 years of experience under its belt.
-1. Experience. Truth to be told, we already have Node.js experience and know many other Node.js developers.
+1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors to our platform is to source from where the larger pool of skilled engineers. As of this writing (2019), Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
+1. Node.js is a mature framework. Chasing popular isn't what we here at Khatm are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has a decade under its belt.
+1. Personal Experience. Truth to be told, we already have Node.js experience and know many other Node.js developers.
+
+## Hapi.js
+
+One of the reasons Khatm exists is to give people the opportunity to experience real-world software development, especially if they're young and need that valuable entry-level experience. 
+
+Khatm helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. Hapi.js offers these things and Khatm will continue to leverage the community for best practices. 
+
+In some areas, such as cost-effective, scalable, extensible, backend servers... we take re-invention of wheels as a serious offense.
+
+[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses Hapi to serve mobile applications and SPA websites.
+
+Out of the box, Hapi offers (straight out of the website):
+- End-to-end Code Hygiene — hapi requires the most secure settings to manage, control, and distribute code, including 2FA for all contributors.
+- Secure Defaults, Updated Regularly — every hapi component comes with the most secure defaults out-of-the-box. Along with protecting server load with payload limits and request timeouts, hapi blocks error messages that could leak information or echo back exploits.
+- Integrated Authorization and Authentication Architecture — the most comprehensive authorization and authentication API available in a Node framework.
+- Advanced Features — with encrypted and signed cookies, secret or key rotation, and HTTP security headers, there are no excuses for building insecure applications.
+Reliable, Predictable Ownership – when something goes wrong, you know who to contact. Security updates are handled under a strict, well-defined protocol.
+- Rich ecosystem – hapi’s extensive set of official plugins means no more blindly trusting some middleware you found for critical functionality just because it has a high count on npm.
+- In-house Security Expertise – created by Eran Hammer, the author of the OAuth specifications and other identity protocols.
 
 ## The Hapi Pal Design
-[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses Hapi to create a pure API backend to serve mobile applications and SPA websites.
 
-[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a CLI to help create hapi projects and to quickly add boilerplate code for routes and services.
+[Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a CLI to create projects, and quickly add boilerplate code for routes and services. Khatm also uses Hpal's documentation as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices).
 
-But the most valuable thing that Hpal provides Khatm is their documentation of their [design paradigms](https://hapipal.com/best-practices). The community has taken this, and along with the [RealWorld spec](https://github.com/gothinkster/realworld) to create [helpful examples](https://github.com/devinivy/hapipal-realworld-example-app).
+## RealWorld Spec Community
 
-One of the reasons Khatm exists is to give people the opportunity to experience real-world software development, especially if they're young and need that valuable entry-level experience. Khatm helps by using technology that comes with lots of documentation, content on forums, and very importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. Hapi.js offers these things and Khatm will continue to leverage the community for best practices. We take re-invention of wheels as a serious offense.
+The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [helpful examples](https://github.com/devinivy/hapipal-realworld-example-app).
