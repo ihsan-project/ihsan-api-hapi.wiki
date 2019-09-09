@@ -79,4 +79,14 @@ When to update the version will be up to by the application developer and the bu
 
 ## Access Key Authorization
 
+The [Security and Privacy](https://github.com/khatm-org/khatm-api/wiki/Security-and-Privacy) document describes our decision to use the platform's SSO services to authenticate a user.
+
+Once a new user is authenticated on the client application with a platform provider (Google or Apple), an `Authorization` is created in our system for that `User`. An authorized user has a random `Access Key` generated and stored in the database. This is a long-living `Access Key` that will be used to authenticate the user between all clients, once the platform provider has authenticated that user on the client device.
+
+The random `Access Key` satisfies the security principle of remaining patternless. If a hacker were to break the SSL encryption on HTTPS requests for an area where there are many people using Khatm services, thus collecting multiple Access Keys, they might be able to reverse engineer a pattern that they can then use to hijack other user accounts.
+
+Relying on the platform provider's SSO allows us to keep things simple. Notice that we did not have to deal with encryption/decryption of passwords or keys in this scheme. Cryptographic calculations are CPU intensive work that locks up the servers from continuing to resolve API requests. Avoiding them as much as possible is ideal. 
+
+Unfortunately, we won't be avoiding them entirely in this scheme since it's good practice to decrypt the platform keys during the SSO process to verify that the tokens haven't been compromised. Oh well, we try our best.
+
 ## OpenAPI 3.0 Documentation
