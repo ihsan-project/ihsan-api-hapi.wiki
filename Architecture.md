@@ -73,6 +73,8 @@ The `Settings` Schmervice was created to deal with handling security and version
 
 The Settings Schmervice will be able to determine the authorized state of the caller to the endpoint and serve the correct data. We will have to be careful to not expose any important information to unauthorized callers. Also, we can filter different types of data based on the user, such as which localized version of the copy to serve.
 
+The client applications should be intelligent about when to call the endpoint, but there won't be a way to avoid redundant calls. In which case we have a version number associated with the response. Client applications should send the version of the last settings they've received, and the Settings Schmervice will respond with a 204 if there is no new data. This should help reduce the communication load further.
+
 ## Access Key Authorization
 
 ## OpenAPI 3.0 Documentation
