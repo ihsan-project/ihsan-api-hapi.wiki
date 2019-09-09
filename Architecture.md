@@ -58,22 +58,24 @@ Most of the early architecture of Khatm API was inspired (and copied!) out of th
 
 # Khatm API
 
-Some of the unique architectural decisions we've made are outlined in this section.
+These are the frameworks and design patterns specific to Khatm.
 
 ## Settings Schmervice
 
-Experience has shown us that having some sort of system-level settings from the server to the client applications really help with,
-- Experimenting with new features, this is called "feature flagging." It's also a way of instilling a safety shutoff system for the real risky experiments, in case something goes wrong, or it wasn't built right.
+Experience has shown us that having some system-level settings from the server to client applications help with,
+- Experimenting with new features, aka feature flagging. Example of a feature flag is a safety shutoff system for risky experiments, in case something goes wrong or it wasn't built right.
 - Business constants you might want to change later. Things like in-app purchase products that are available for sale.
-- Copy and Localization. To be a global organization, Khatm needs to provide a mechanism to provide some translated content to the client applications that can't be bundled with the build. Error messages, for example, are notoriously difficult to manage. Should the client-side handle the copy when there's a failure from an API call? That way the product team can quickly determine the best tone without having to go to the backend engineers to make a change? We don't know yet what's the best approach, but it would be nice to have the mechanism in place to support either and both.
+- Copy and Localization. To be a global organization, Khatm needs to provide a mechanism to provide translated content to the client applications that can't be bundled with the build. Error messages, for example, are notoriously difficult to localize on the client-side. But then the product team can't quickly update without having to go to the backend engineers to make a change. We don't know yet what's the best approach, but it would be nice to have the mechanism in place to support both.
 
-The downside of having an endpoint that can be called on the first launch of client applications, which means that it's unauthorized, is the vulnerability of course, but also load on our servers. This will essentially be one of the highest hitting endpoints in the system, and so special care needs to be placed on it.
+One drawback of having an endpoint that can be called on the first launch of client applications means that it's unauthorized and vulnerability. Another drawback is that it will be a load on our servers. This will be one of the highest hitting endpoints in the system, so special care is advised.
 
-The `Settings` Schmervice was created to deal with handling security and versioning. Firstly, it's important that we don't take any hits to the database for this. That helps reduce load issues tremendously if this doesn't have to then make another I/O operation too. Instead all the data will be in memory `./lib/constants.js`.
+The `Settings` Schmervice was created to deal with handling security and versioning. Firstly, it's important that we don't take any hits to the database for this. That helps reduce load issues tremendously if this doesn't have to then make another I/O operation too. Instead, all the data will be in memory through `./lib/constants.js`.
 
 The Settings Schmervice will be able to determine the authorized state of the caller to the endpoint and serve the correct data. We will have to be careful to not expose any important information to unauthorized callers. Also, we can filter different types of data based on the user, such as which localized version of the copy to serve.
 
-The client applications should be intelligent about when to call the endpoint, but there won't be a way to avoid redundant calls. In which case we have a version number associated with the response. Client applications should send the version of the last settings they've received, and the Settings Schmervice will respond with a 204 if there is no new data. This should help reduce the communication load further.
+The client applications should be intelligent about when to call the endpoint, but there might not be a way to avoid redundant calls. In which case we have a version number associated with the response. Client applications should send the version of the last settings they've received, and the Settings Schmervice will respond with a 204 if there is no new data.
+
+When to update the version will be up to by the application developer and the business need. When the team determines that a constants change needs to be communicated to all the applications on the next launch, they should increment the integer value.
 
 ## Access Key Authorization
 
