@@ -88,5 +88,3 @@ The random `Access Key` satisfies the security principle of remaining patternles
 Relying on the platform provider's SSO allows us to keep things simple. Notice that we did not have to deal with encryption/decryption of passwords or keys in this scheme. Cryptographic calculations are CPU intensive work that locks up the servers from continuing to resolve API requests. Avoiding them as much as possible is ideal. 
 
 Unfortunately, we won't be avoiding them entirely in this scheme since it's good practice to decrypt the platform keys during the SSO process to verify that the tokens haven't been compromised. Oh well, we try our best.
-
-## OpenAPI 3.0 Documentation
