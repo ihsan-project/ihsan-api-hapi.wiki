@@ -19,7 +19,7 @@ But, don't use that to stop you from using the resources here to move forward wi
 
 1. Everything in [the community](https://github.com/khatm-org/khatm-api/wiki/Architecture#the-community) section of the Khatm Architecture, you can have with `npx hpal create [project name]`.
 1. [Beta 0.1](https://github.com/khatm-org/khatm-api/releases/tag/0.1). Includes some more production necessary frameworks.
-  - Attached is a `khatm-api.wiki.zip` with the complementing version of this wiki at that time. Everything in the `Khatm API` section of the `Architecture` docs is included in this release.
+    - Attached is a `khatm-api.wiki.zip` with the complementing version of this wiki at that time. Everything in the `Khatm API` section of the `Architecture` docs is included in this release.
 
 ## How to contribute
 
