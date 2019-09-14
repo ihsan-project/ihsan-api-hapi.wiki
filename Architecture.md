@@ -28,6 +28,10 @@ Out of the box, Hapi offers (straight out of their website):
 - Rich ecosystem – hapi’s extensive set of official plugins means no more blindly trusting some middleware you found for critical functionality just because it has a high count on npm.
 - In-house Security Expertise – created by Eran Hammer, the author of the OAuth specifications and other identity protocols.
 
+### Recommended Reading
+- [Hapi.js Tutorials](https://hapi.dev/tutorials/). Skip the `Express Migration` section.
+- [List of official plugins](https://hapi.dev/plugins/). Good to know what's available before recreating them by accident.
+
 ## The Hapi Pal Design
 
 [Hapi Pal](https://hapipal.com/) is a collection of best practices for Hapi developers. Hpal provides a [CLI](https://hapipal.com/docs/hpal) to create projects, and quickly add boilerplate code for routes and services. 
@@ -43,13 +47,14 @@ Right [out of the box]((https://hapipal.com/docs/boilerplate#--the-pal-boilerpla
 We've also added the following from the Hpal community:
 - [Objection ORM flavor](https://github.com/hapipal/boilerplate#objection-orm). [Github code](https://github.com/hapipal/boilerplate/commit/objection)
 
-Khatm also uses [Hpal's documentation](https://hapipal.com/docs) as a jumping point for architecture through their [design paradigms](https://hapipal.com/best-practices). 
-
-Reading their [getting started](https://hapipal.com/getting-started) document was like slowly walking into a pool a little too early in the summer, testing the temperature each way. Easier entry to the normally choppy waters of a production environment at sea.
+### Recommended Reading
+- [Getting started](https://hapipal.com/getting-started). A good introduction to backend development, and all the considerations that must be taken for production facing application servers.
+- [Best Practices](https://hapipal.com/best-practices). Good to keep in mind as Khatm scales and have to eventually manage multiple different applications while sharing common code and resources.
+- [Objection.js Guide](https://vincit.github.io/objection.js/guide/). Objection.js library will be the main method for developers to interface with the database. Knowing how to create optimized queries to a SQL database is **critical** when scaling a production facing platform that serves client requests globally.
 
 ## RealWorld Spec Community
 
-The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [helpful examples](https://github.com/devinivy/hapipal-realworld-example-app). 
+The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [a bootstrap](https://github.com/devinivy/hapipal-realworld-example-app). 
 
 Most of the early architecture of Khatm API was inspired (and copied!) out of that example, such as:
 - [Schmervices](https://hapipal.com/docs/schmervice) such as `User`
