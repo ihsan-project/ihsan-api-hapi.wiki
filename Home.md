@@ -5,7 +5,7 @@ Khatm aims to be a learning platform for Technical Entrepreneurs who wish to gai
 
 ## How to learn, and build your own
 
-We, here at Khatm, understand how difficult it is when beginning something, there are few clear entry points in the world of IT. This platform and these documentations are our way of helping deal with the complex network of knowledge you will need to stand up a successful product.
+We understand how difficult it is when beginning something, there are few clear entry points in the world of IT. This platform and these documentations are our way of helping deal with the complex network of knowledge you will need to stand up a successful product.
 
 This is not the one-stop-shop for people brand new to development. We suggest that you know how to read and write Javascript ES6 code before you begin. One of the reasons we chose Node.js is because of the massive amount of free guides and information that is available. Once you've gained some familiarity with programming in Javascript, you can use the resources here to jump-start your business idea. 
 
