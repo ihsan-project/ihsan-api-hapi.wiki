@@ -5,12 +5,6 @@ Khatm aims to be a learning platform for Technical Entrepreneurs who wish to gai
 
 We use the Hapi.js system of libraries, which is built and maintained by the technical teams at Walmart to specifically deal with Black Friday online traffic, and scale to compete against Amazon in online order and delivery.
 
-## Table of Contents
-
-- [Architecture](https://github.com/khatm-org/khatm-api/wiki/Architecture)
-- [Guidelines](https://github.com/khatm-org/khatm-api/wiki/Guidelines)
-- [Security and Privacy](https://github.com/khatm-org/khatm-api/wiki/Security-and-Privacy)
-
 ## How to learn, and build your own
 
 We, here at Khatm, understand how difficult it is when beginning something, there are few clear entry points in the world of IT. This platform and these documentations are our way of helping deal with the complex network of knowledge you will need to stand up a successful product.
