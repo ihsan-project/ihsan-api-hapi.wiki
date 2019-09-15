@@ -18,7 +18,7 @@ If you are brand new to programming, this may not be the best starting point for
 But, don't use that to stop you from using the resources here to move forward with your idea. We have provided the following list of releases that you can use to jumpstart your development at each scale of development.
 
 1. Most everything in [the community](https://github.com/khatm-org/khatm-api/wiki/Architecture#the-community) section of the Khatm Architecture, you can have with `npx hpal create [project name]`.
-1. [Beta 0.1](https://github.com/khatm-org/khatm-api/releases/tag/0.1) - Starting point if you want 80% of what you need for a production ready app.
+1. [Pareto Beta 0.1](https://github.com/khatm-org/khatm-api/releases/tag/0.1) - Starting point if you want 80% of what you need for a production ready app.
     - Includes the Realworld community frameworks, and also
     - Everything in the `Khatm API` section of the `Architecture` docs (that are attached to release) 
 
