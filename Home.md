@@ -28,17 +28,17 @@ We have provided the following releases that you can use to jumpstart your devel
 
 **Note:** Attached in each release is a `khatm-api.wiki.zip` with the complementing version of this wiki.
 
-Use these releases as starting points or reference points. Hapi Pal haute-couture library makes it easy to delete or rename files without having to update very many `require`s and config files. So it won't take you that long to reconfigure the project to be specific to yours.
+Use these releases as starting points or references. Hapi Pal haute-couture library makes it easy to delete or rename files without having to update very many `require`s and config files. So it is easier to reconfigure the project to be specific to yours.
 
 ## How to contribute
 
-We hope that you use our bootstraps, or fork our entire codebase and find value out of them. And, if there is anything missing or incorrect, we would love it if you would let us know by [creating an issue](https://github.com/khatm-org/khatm-api/issues). We would love white-hat hacker input on security, and industry professional guidance wherever possible.
+We hope that you use our bootstraps, or fork our entire codebase and get value out of them. And, if there is anything missing or incorrect, we would love it if you would let us know by [creating an issue](https://github.com/khatm-org/khatm-api/issues). We encourage white-hat hacker input on security, and industry professional guidance wherever possible.
 
-If you would like to be a part of the Khatm project in a more significant way and become a contributor, please
+If you would like to be a part of the current Khatm project by becoming a contributor, please
 1. Jump into our [project board](https://github.com/khatm-org/khatm-api/projects/1)
 1. [Create a fork](https://guides.github.com/activities/forking/) of our code into your repository.
 1. Assign yourself to an issue from the `Backlog`
 1. Follow the `Readme.md` to create your development environment on your computer
 1. Push your changes through a [Github Pull Request](https://help.github.com/en/articles/about-pull-requests).
 
-We will review the code, offer suggestions, and gladly merge your contribution into our code base.
+We will review the code, offer suggestions, and gladly merge your contribution into the codebase. Seeing you at the top of Khatm's [list of contributors](https://github.com/khatm-org/khatm-api/graphs/contributors) would bring us joy and humble us. 
