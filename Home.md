@@ -1,9 +1,7 @@
 # Khatm API Developer Documentation
 Welcome to the Khatm API project. An open-source project to support the Khatm platform that brings the experience of completing the Quran to Muslims all over the world.
 
-Khatm aims to be a learning platform for Technical Entrepreneurs who wish to gain the necessary skills to bring their team's vision to life. We use standard open-source technology that have been vetted in production for years. 
-
-We use the Hapi.js system of libraries, which is built and maintained by the technical teams at Walmart to specifically deal with Black Friday online traffic, and scale to compete against Amazon in online order and delivery.
+Khatm aims to be a learning platform for Technical Entrepreneurs who wish to gain the necessary skills to bring their team's vision to life. We use open-source technology that has been vetted in production, such as the Hapi.js system of libraries, built and maintained by the developers at Walmart to deal with Black Friday online traffic and compete against Amazon.
 
 ## How to learn, and build your own
 
