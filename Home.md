@@ -20,11 +20,9 @@ Don't take these documents lightly, invest some time in reading, even if you may
 We have provided the following releases that you can use to jumpstart your development at each scale of development.
 
 1. Most everything in [the community](https://github.com/khatm-org/khatm-api/wiki/Architecture#the-community) section of the Khatm Architecture, you can have with `npx hpal create [project name]`.
-1. [Pareto Beta 0.1](https://github.com/khatm-org/khatm-api/releases/tag/0.1) - Starting point if you want 80% of what you need for a production-ready appliction.
-    - Includes the Realworld community frameworks, and also
-    - Everything in the `Khatm API` section of the `Architecture` docs (that are attached to release) 
+1. [Pareto Beta 0.2](https://github.com/khatm-org/khatm-api/releases/tag/0.2) - Starting point if you want 80% of what you need for a production-ready application.
 
-**Note:** Attached in each release is a `khatm-api.wiki.zip` with the complementing version of this wiki.
+**Note:** Attached in each release is a Git SHA to the complementing version of this wiki. You can clone this wiki and navigate to that commit to view this wiki at the time of this release.
 
 Use these releases as starting points or references. Hapi Pal haute-couture library makes it easy to delete or rename files without having to update very many `require`s and config files. So it is easier to reconfigure the project to be specific to yours.
 
