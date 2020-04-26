@@ -17,7 +17,7 @@ Don't take these documents lightly, invest some time in reading, even if you may
 
 ### Bootstrap your project
 
-We have provided the following releases that you can use to jumpstart your development at each scale of development.
+We have provided the following releases that you can use to jumpstart your venture at each scale of development.
 
 1. Most everything in [the community](https://github.com/khatm-org/khatm-api/wiki/Architecture#the-community) section of the Khatm Architecture, you can have with `npx hpal create [project name]`.
 1. [Pareto Beta 0.2](https://github.com/khatm-org/khatm-api/releases/tag/0.2) - Starting point if you want 80% of what you need for a production-ready application.
