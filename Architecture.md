@@ -1,19 +1,19 @@
-One of the reasons Khatm exists is to give people the opportunity to experience real-world software development, especially if they're young and need that valuable entry-level experience. 
+Khatm exists as a learning platform, to give people the opportunity to experience real-world software development, especially if they need that valuable entry-level experience.
 
 Khatm helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. 
 
-In some areas, such as cost-effective, scalable, extensible, backend servers... we take re-invention of wheels as a serious offense. Khatm leverages the community for best practices, from top to bottom.
+In creating cost-effective, scalable, extensible, backend servers we take re-invention of wheels as a serious offense. Khatm leverages the community for best practices, from top to bottom.
 
 # The community
 
 ## Node.js Environment
-Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any bad ones that didn't fit the current and future needs of Khatm.
+Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any "bad" ones that didn't fit the current and future needs of Khatm.
 
 But there were a few key aspects of the Khatm organization, and our vision, that helped us land on Node.js.
 
-1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors to our platform is to source from the larger pool of skilled engineers. As of this writing (2019), Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
+1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors is to source from the largest pool of skilled engineers. As of this writing, Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
 1. Node.js is a mature framework. Chasing popular isn't what we here at Khatm are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has a decade under its belt.
-1. Personal Experience. Truth to be told, we already have Node.js experience in enterprise-class software and know many other Node.js developers.
+1. Personal Experience. Truth to be told, we already have Node.js experience and know many other Node.js developers.
 
 ## Hapi.js
 
@@ -31,6 +31,7 @@ Out of the box, Hapi offers (straight out of their website):
 ### Recommended Reading
 - [Hapi.js Tutorials](https://hapi.dev/tutorials/). Skip the `Express Migration` section.
 - [List of official plugins](https://hapi.dev/plugins/). Good to know what's available before recreating them by accident.
+- [Eran Hammer's blog, universe](https://hueniverse.com/). He's the author and maintainer of the Hapi.js libraries.
 
 ## The Hapi Pal Design
 
@@ -68,11 +69,12 @@ These are the frameworks and design patterns specific to Khatm.
 ## Settings Schmervice
 
 Experience has shown us that having some system-level settings from the server to client applications help with,
-- Experimenting with new features, aka feature flagging. Example of a feature flag is a safety shutoff system for risky experiments, in case something goes wrong or it wasn't built right.
+- Experimenting with new features, aka feature flagging. An example of a feature flag is a safety shutoff system for risky experiments, in case something goes wrong or it wasn't built right.
 - Business constants you might want to change later. Things like in-app purchase products that are available for sale.
-- Copy and Localization. To be a global organization, Khatm needs to provide a mechanism to provide translated content to the client applications that can't be bundled with the build. Error messages, for example, are notoriously difficult to localize on the client-side. But then the product team can't quickly update without having to go to the backend engineers to make a change. We don't know yet what's the best approach, but it would be nice to have the mechanism in place to support both.
+- Copy and Localization. To be a global organization, Khatm needs to provide a mechanism to provide translated content to the client applications that can't be bundled with the build. 
+- Error codes and their meaning. The client dev team can decide how to interpret these codes and their meaning.
 
-One drawback of having an endpoint that can be called on the first launch of client applications means that it's unauthorized and vulnerability. Another drawback is that it will be a load on our servers. This will be one of the highest hitting endpoints in the system, so special care is advised.
+One drawback of having an endpoint that can be called on the first launch of client applications means that it's unauthorized and vulnerable. Another drawback is that it will be a load on our servers. This will be one of the highest hitting endpoints in the system, so special care is advised.
 
 The `Settings` Schmervice was created to deal with handling security and versioning. Firstly, it's important that we don't take any hits to the database for this. That helps reduce load issues tremendously if this doesn't have to then make another I/O operation too. Instead, all the data will be in memory through `./lib/constants.js`.
 
@@ -81,6 +83,10 @@ The Settings Schmervice will be able to determine the authorized state of the ca
 The client applications should be intelligent about when to call the endpoint, but there might not be a way to avoid redundant calls. In which case we have a version number associated with the response. Client applications should send the version of the last settings they've received, and the Settings Schmervice will respond with a 204 if there is no new data.
 
 When to update the version will be up to by the application developer and the business need. When the team determines that a constants change needs to be communicated to all the applications on the next launch, they should increment the integer value.
+
+## API Key Validation
+
+APIs that don't require an authorization, like settings, should still require an API key in the header from a client. This acts as the first line of defense for your servers against bots and crawlers.
 
 ## Access Key Authorization
 
