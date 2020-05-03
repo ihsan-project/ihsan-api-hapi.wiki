@@ -17,7 +17,7 @@ But there were a few key aspects of the Khatm organization, and our vision, that
 
 ## Hapi.js
 
-[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses Hapi to serve mobile applications and [SPA Websites](https://merehead.com/blog/single-page-application-vs-multi-page-application/).
+[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses the Hapi framework to provide REST APIs to provide data for our mobile applications and [SPA Websites](https://merehead.com/blog/single-page-application-vs-multi-page-application/).
 
 Out of the box, Hapi offers (straight out of their website):
 - End-to-end Code Hygiene — hapi requires the most secure settings to manage, control, and distribute code, including 2FA for all contributors.
@@ -27,6 +27,8 @@ Out of the box, Hapi offers (straight out of their website):
 - Reliable, Predictable Ownership – when something goes wrong, you know who to contact. Security updates are handled under a strict, well-defined protocol.
 - Rich ecosystem – hapi’s extensive set of official plugins means no more blindly trusting some middleware you found for critical functionality just because it has a high count on npm.
 - In-house Security Expertise – created by Eran Hammer, the author of the OAuth specifications and other identity protocols.
+
+The creator of Hapi wrote a [post summarizing all the reasons to chose Hapi.js](https://hueniverse.com/why-you-should-consider-hapi-6163689bd7c2) over other Node frameworks. We agree with all of them, primarily the security and control over dependent libraries.
 
 ### Recommended Reading
 - [Hapi.js Tutorials](https://hapi.dev/tutorials/). Skip the `Express Migration` section.
@@ -61,6 +63,14 @@ Most of the early architecture of Khatm API was inspired (and copied!) out of th
 - [Schmervices](https://hapipal.com/docs/schmervice) such as `User`
 - [Schwifty](https://hapipal.com/docs/schwifty) which provides a wrapper around [knex](http://knexjs.org/). Knex provides helpful production maintenance and scaling activities such as migrations and seeding of data.
 - Error Extension on [Pre-Response Lifecycle](https://hapi.dev/api/?v=18.3.2#request-lifecycle). Extensions and Request LifeCycles exemplifies a powerful aspect of the Hapi.js framework.
+
+## Why not Express.js?
+
+Express.js is a great framework but is barebones and lacks anything but the basics out of the box. This is great if you really want to understand backend development, incrementally build all the parts, and really get to know what goes into running a secure production backend API server.
+
+And while Khatm is a learning platform, our primary goal is to teach people how to build products and businesses. We believe that once you gain experience through the Khatm system, in your next project you can replace parts of Khatm with your own experiments. We encourage starting from scratch with Express.js or check out any of the [other well established Express.js frameworks](https://expressjs.com/en/resources/frameworks.html). 
+
+These frameworks are equivalent to the Hapi.js suite of libraries, offering industry-standard toolkits and security settings out of the box.
 
 # Khatm API
 
