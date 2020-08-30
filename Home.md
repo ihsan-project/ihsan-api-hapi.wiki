@@ -20,7 +20,7 @@ Don't take these documents lightly, invest some time in reading, even if you may
 We have provided the following releases that you can use to jumpstart your venture at each scale of development. The full list can be found in our [Release Log](https://khatm.org/engineering/release-log/).
 
 1. Most everything in [the community](https://github.com/khatm-org/khatm-api/wiki/Architecture#the-community) section of the Khatm Architecture, you can have with `npx hpal create [project name]`.
-1. [Pareto Beta 0.2](https://github.com/khatm-org/khatm-api/releases/tag/0.2) - Starting point if you want 80% of what you need for a production-ready application.
+1. [Pareto Beta 0.3](https://github.com/khatm-org/khatm-api/releases/tag/0.3) - Starting point if you want 80% of what you need for a production-ready application.
 
 **Note:** Attached in each release is a Git SHA to the complementing version of this wiki. You can clone this wiki and navigate to that commit to view this wiki at the time of this release.
 
