@@ -1,5 +1,5 @@
 ## Code Styling
-Khatm follows the [Hapi Style Guide](https://hapi.dev/resources/styleguide/), which is enforced by the ESLint settings in `./.eslintrc.json`
+Ihsan Hapi API follows the [Hapi Style Guide](https://hapi.dev/resources/styleguide/), which is enforced by the ESLint settings in `./.eslintrc.json`
 
 ## Unit Testing
 The closer to 100% coverage we achieve with unit tests, the more confidence we will have when we make
