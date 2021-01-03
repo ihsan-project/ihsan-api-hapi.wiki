@@ -1,23 +1,23 @@
-Khatm exists as a learning platform, to give people the opportunity to experience real-world software development, especially if they need that valuable entry-level experience.
+Ihsan exists as a learning platform, to give people the opportunity to experience real-world software development, especially if they need that valuable entry-level experience.
 
-Khatm helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. 
+Ihsan helps by using technology that comes with lots of documentation and content on forums. But more importantly, professionally built [and maintained](https://medium.com/walmartlabs/optimizing-hapijs-for-benchmarks-737f371265e9) libraries and services. 
 
-In creating cost-effective, scalable, extensible, backend servers we take re-invention of wheels as a serious offense. Khatm leverages the community for best practices, from top to bottom.
+In creating cost-effective, scalable, extensible, backend servers we take re-invention of wheels as a serious offense. Ihsan leverages the community for best practices, from top to bottom.
 
 # The community
 
 ## Node.js Environment
-Khatm API is built on Node.js. In our research and experience of other API frameworks, we haven't found any "bad" ones that didn't fit the current and future needs of Khatm.
+The Ihsan Hapi API is built on Node.js. In our research and experience of other API frameworks, we haven't found any "bad" ones that didn't fit the current and future needs of Ihsan.
 
-But there were a few key aspects of the Khatm organization, and our vision, that helped us land on Node.js.
+But there were a few key aspects of the Ihsan Project, and our vision, that helped us land on Node.js.
 
-1. Khatm Org is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors is to source from the largest pool of skilled engineers. As of this writing, Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
-1. Node.js is a mature framework. Chasing popular isn't what we here at Khatm are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has a decade under its belt.
+1. The Ihsan Project is an open-source community. As such, the best way to attract and retain dedicated and passionate contributors is to source from the largest pool of skilled engineers. As of this writing, Javascript is the [most popular programming language](https://insights.stackoverflow.com/survey/2019#technology-_-programming-scripting-and-markup-languages), and Node.js is the [most popular backend framework](https://insights.stackoverflow.com/survey/2019#technology-_-other-frameworks-libraries-and-tools).
+1. Node.js is a mature framework. Chasing popular isn't what we here at Ihsan are about, that's why we didn't choose Go or Rust. We want stable frameworks that have been tested in the field, and Node.js has a decade under its belt.
 1. Personal Experience. Truth to be told, we already have Node.js experience and know many other Node.js developers.
 
 ## Hapi.js
 
-[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Khatm uses the Hapi framework to provide REST APIs to provide data for our mobile applications and [SPA Websites](https://merehead.com/blog/single-page-application-vs-multi-page-application/).
+[Hapi.js](https://hapi.dev/) is a suite of Node libraries developed by Walmart engineers that help backend engineers develop a web API service. Ihsan uses the Hapi framework to provide REST APIs to provide data for our mobile applications and [SPA Websites](https://merehead.com/blog/single-page-application-vs-multi-page-application/).
 
 Out of the box, Hapi offers (straight out of their website):
 - End-to-end Code Hygiene — hapi requires the most secure settings to manage, control, and distribute code, including 2FA for all contributors.
@@ -52,14 +52,14 @@ We've also added the following from the Hpal community:
 
 ### Recommended Reading
 - [Getting started](https://hapipal.com/getting-started). A good introduction to backend development, and all the considerations that must be taken for production facing application servers.
-- [Best Practices](https://hapipal.com/best-practices). Good to keep in mind as Khatm scales and have to eventually manage multiple different applications while sharing common code and resources.
+- [Best Practices](https://hapipal.com/best-practices). Good to keep in mind as Ihsan scales and have to eventually manage multiple different applications while sharing common code and resources.
 - [Objection.js Guide](https://vincit.github.io/objection.js/guide/). Objection.js library will be the main method for developers to interface with the database. Knowing how to create optimized queries to a SQL database is **critical** when scaling a production facing platform that serves client requests globally.
 
 ## RealWorld Spec Community
 
 The community has taken Hpal and [RealWorld spec](https://github.com/gothinkster/realworld) to create [a bootstrap](https://github.com/devinivy/hapipal-realworld-example-app). 
 
-Most of the early architecture of Khatm API was inspired (and copied!) out of that example, such as:
+Most of the early architecture of Ihsan Hapi API was inspired (and copied!) out of that example, such as:
 - [Schmervices](https://hapipal.com/docs/schmervice) such as `User`
 - [Schwifty](https://hapipal.com/docs/schwifty) which provides a wrapper around [knex](http://knexjs.org/). Knex provides helpful production maintenance and scaling activities such as migrations and seeding of data.
 - Error Extension on [Pre-Response Lifecycle](https://hapi.dev/api/?v=18.3.2#request-lifecycle). Extensions and Request LifeCycles exemplifies a powerful aspect of the Hapi.js framework.
@@ -68,20 +68,20 @@ Most of the early architecture of Khatm API was inspired (and copied!) out of th
 
 Express.js is a great framework but is barebones and lacks anything but the basics out of the box. This is great if you really want to understand backend development, incrementally build all the parts, and really get to know what goes into running a secure production backend API server.
 
-And while Khatm is a learning platform, our primary goal is to teach people how to build products and businesses. We believe that once you gain experience through the Khatm system, in your next project you can replace parts of Khatm with your own experiments. We encourage starting from scratch with Express.js or check out any of the [other well established Express.js frameworks](https://expressjs.com/en/resources/frameworks.html). 
+And while Ihsan is a learning platform, our primary goal is to teach people how to build products and businesses. We believe that once you gain experience through the Ihsan Software System, in your next project you can replace parts of Ihsan with your own experiments. We encourage starting from scratch with Express.js or check out any of the [other well established Express.js frameworks](https://expressjs.com/en/resources/frameworks.html). 
 
 These frameworks are equivalent to the Hapi.js suite of libraries, offering industry-standard toolkits and security settings out of the box.
 
-# Khatm API
+# Ihsan Hapi API
 
-These are the frameworks and design patterns specific to Khatm.
+These are the frameworks and design patterns specific to Ihsan.
 
 ## Settings Schmervice
 
 Experience has shown us that having some system-level settings from the server to client applications help with,
 - Experimenting with new features, aka feature flagging. An example of a feature flag is a safety shutoff system for risky experiments, in case something goes wrong or it wasn't built right.
 - Business constants you might want to change later. Things like in-app purchase products that are available for sale.
-- Copy and Localization. To be a global organization, Khatm needs to provide a mechanism to provide translated content to the client applications that can't be bundled with the build. 
+- Copy and Localization. To be a global organization, Ihsan needs to provide a mechanism to provide translated content to the client applications that can't be bundled with the build. 
 - Error codes and their meaning. The client dev team can decide how to interpret these codes and their meaning.
 
 One drawback of having an endpoint that can be called on the first launch of client applications means that it's unauthorized and vulnerable. Another drawback is that it will be a load on our servers. This will be one of the highest hitting endpoints in the system, so special care is advised.
@@ -100,11 +100,11 @@ APIs that don't require an authorization, like settings, should still require an
 
 ## Access Key Authorization
 
-The [Security and Privacy](https://github.com/khatm-org/khatm-api/wiki/Security-and-Privacy) document describes our decision to use the platform's SSO services to authenticate a user.
+The [Security and Privacy](https://github.com/ihsan-project/ihsan-api-hapi/wiki/Security-and-Privacy) document describes our decision to use the platform's SSO services to authenticate a user.
 
 Once a new user is authenticated on the client application with a platform provider (Google or Apple), an `Authorization` is created in our system for that `User`. An authorized user has a random `Access Key` generated and stored in the database. This is a long-living `Access Key` that will be used to authenticate the user between all clients, once the platform provider has authenticated that user on the client device.
 
-The random `Access Key` satisfies the security principle of remaining patternless. If a hacker were to break the SSL encryption on HTTPS requests for an area where there are many people using Khatm services, thus collecting multiple Access Keys, they might be able to reverse engineer a pattern that they can then use to hijack other user accounts.
+The random `Access Key` satisfies the security principle of remaining patternless. If a hacker were to break the SSL encryption on HTTPS requests for an area where there are many people using Ihsan services, thus collecting multiple Access Keys, they might be able to reverse engineer a pattern that they can then use to hijack other user accounts.
 
 Relying on the platform provider's SSO allows us to keep things simple. Notice that we did not have to deal with encryption/decryption of passwords or keys in this scheme. Cryptographic calculations are CPU intensive work that locks up the servers from continuing to resolve API requests. Avoiding them as much as possible is ideal. 
 
