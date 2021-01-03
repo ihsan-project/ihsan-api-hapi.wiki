@@ -1,4 +1,4 @@
-We've given this a lot of thought because protecting the privacy of our users is necessary for Khatm to achieve our goals. We ended up landing on a simple scheme for authorizing users to use our services, but with a lot of best practices, and a set of guidelines, to help us continue to scale into a global organization.
+We've given this a lot of thought because protecting the privacy of our users is necessary for Ihsan to achieve our goals. We ended up landing on a simple scheme for authorizing users to use our services, but with a lot of best practices, and a set of guidelines, to help us continue to scale into a global organization.
 
 ## Guidelines
 
@@ -11,7 +11,7 @@ The following rules make things more challenging for us, but also protects us an
 
 ## Relying on Platform Providers and SSO
 
-Google and Apple, who are not only the application services we use but also the operating systems that our mobile client users are on, are able and willing to provide the best security they can. By relying only on the platform providers for authentication, our authorization system for our Khatm platform services can remain simple. 
+Google and Apple, who are not only the application services we use but also the operating systems that our mobile client users are on, are able and willing to provide the best security they can. By relying only on the platform providers for authentication, our authorization system for our Ihsan platform services can remain simple. 
 
 In worst-case scenario, if there is a data breach in our databases, user password information cannot be decoded because we don't collect any. We aim to achieve two security principles, **patternless** and **worthless**. We hope to be worthless and uninteresting for anyone wishing to maliciously profit from the people who use our services.
 
