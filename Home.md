@@ -1,3 +1,17 @@
+# Ihsan API Hapi Bootstrap
+- Node single-threaded, asynchronous I/O
+- Hapi.js secure JS core web framework of libraries
+  - The core of Hapi is Service-oriented, services are a first-class entity
+- Hapi Pal bootstrap using Objection ORM and CLI
+  - Testing and assertion using Code and Lab
+  - Haute-couture for dynamic file mapping of plugins, services, and routes
+  - Mixing imperative and declarative code with Glue and Confidence
+  - CLI commands, eg. boot up Repl with the server instance loaded
+- Objection.js offers,
+  - Native async and promises on all APIs
+  - Migrations, seeding, and query building from Knex.js
+  - Basic and advanced relation mapping
+
 # Ihsan API Developer Documentation
 Welcome to the Ihsan API project. An open-source project to support the Ihsan platform that brings the experience of completing the Quran to Muslims all over the world.
 
