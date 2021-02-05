@@ -10,8 +10,11 @@ The Ihsan API boostrap offers:
   - CLI commands, eg. boot up Repl with the server instance loaded
 - Objection.js offers,
   - Native async/awaits on all APIs
-  - Migrations, seeding, and query building from Knex.js
+  - Migrations, seeding, and query building using Knex
   - Basic and advanced relation mapping
+- Settings Service for mapping constants and strings between client and backend
+- API Key validation of all APIs
+- Access Key Auth using Google SSO
 
 # Ihsan API Developer Documentation
 Welcome to the Ihsan API project. An open-source project to support the Ihsan platform that brings the experience of completing the Quran to Muslims all over the world.
