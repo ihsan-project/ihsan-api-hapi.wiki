@@ -1,14 +1,15 @@
 # Ihsan API Hapi Bootstrap
+The Ihsan API boostrap offers:
 - Node single-threaded, asynchronous I/O
-- Hapi.js secure JS core web framework of libraries
-  - The core of Hapi is Service-oriented, services are a first-class entity
+- Hapi.js secure JS web framework of libraries
+  - Service-oriented, MCS vs MVC
 - Hapi Pal bootstrap using Objection ORM and CLI
   - Testing and assertion using Code and Lab
   - Haute-couture for dynamic file mapping of plugins, services, and routes
   - Mixing imperative and declarative code with Glue and Confidence
   - CLI commands, eg. boot up Repl with the server instance loaded
 - Objection.js offers,
-  - Native async and promises on all APIs
+  - Native async/awaits on all APIs
   - Migrations, seeding, and query building from Knex.js
   - Basic and advanced relation mapping
 
