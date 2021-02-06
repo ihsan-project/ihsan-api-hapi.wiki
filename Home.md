@@ -6,6 +6,7 @@ The Ihsan API boostrap offers:
 - Hapi Pal bootstrap using Objection ORM and CLI
   - Testing and assertion using Code and Lab
   - Haute-couture for dynamic file mapping of plugins, services, and routes
+  - Validating properties and models with Joi
   - Mixing imperative and declarative code with Glue and Confidence
   - CLI commands, eg. boot up Repl with the server instance loaded
 - Objection.js offers,
